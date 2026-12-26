@@ -1,0 +1,104 @@
+:root{
+    --ink:#1a1d29;
+    --gray:#565c6d;
+    --line : #d9dde4;
+    --soft : #eef1f5;
+    --red : #d4142a;
+}
+body{
+    margin: 0;
+    font-family: Archivo, "Segoe UI", sans-serif;
+    line-height: 1.5;
+    color : var(--ink);
+}
+h1, h2, h3, p, ul {
+    margin: 0;
+}
+ul{
+    list-style: none;
+}
+a{
+    color : inherit;
+    text-decoration: none;
+}
+h2{
+    font-size: 30px;
+    font-stretch: 118%;
+}
+button, input{
+    font: inherit;
+    color: inherit;
+}
+button{
+    cursor : pointer
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+}
+main{
+    min-height: 60vh;
+}
+main.container{
+    padding-top: 24px;
+    padding-bottom: 64px;
+}
+.header{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+
+}
+.header-row{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    height: 70px;
+}
+.search{
+    flex : 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 44px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--soft);
+
+
+}
+.search input{
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+}
+.search button{
+    height: 44px;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--ink);
+    color: #fff;
+    font-weight: 600;
+}
+.cart-link{
+    font-weight: 600;
+    white-space: nowrap;
+}
+.cart-link:hover{
+    color: var(--red);
+}
+.footer{
+    background: var(--soft);
+    padding: 34px 0 20px;
+}
