@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <?php require_once __DIR__ . "/includes/header.php"; ?>
 
 <main class="container home">
@@ -57,3 +58,11 @@
 </main>
 
 <?php require_once __DIR__ . "/includes/footer.php"; ?>
+=======
+<?php 
+$title =  "Thiết bị diện tử ";
+require_once __DIR__ . "/includes/header.php";
+?>
+<h1><?= $title ?></h1>
+<?php require_once __DIR__ . "/includes/footer.php"; ?>
+>>>>>>> fc80aa51a9d3f0687f0adba86bcdd13af09ff645
